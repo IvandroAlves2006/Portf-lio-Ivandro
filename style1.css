@@ -1,0 +1,120 @@
+
+
+:root {
+    --fundo: #ECE7D1; /*Cor de fundo*/
+    --texto: #DBCEA5; /*Cor do texto*/
+}
+
+
+
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+
+body {
+    background-color: var(--fundo);
+}
+
+.div1 {
+    grid-column: span 5 / span 5;
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 120px;
+}
+
+#nomeh1 {
+    text-shadow: 2px 2px 2px black;
+    color: var(--texto);
+    font-family: 'Arial', sans-serif;
+    font-style: italic;
+}
+
+header {
+   .
+}
+
+.links {
+    display: flex;
+    gap: 45px;
+    text-shadow: 1px 1px 1px black;
+}
+    
+
+#inicioind {
+    color: var(--texto);
+    text-decoration: none;
+    font-family: 'Arial', sans-serif;
+    border: solid 1px white;
+    border-radius: 5px;
+    padding: 5px 10px;
+    background-color: white;
+}
+
+#projetosind {
+    color: var(--texto);
+    text-decoration: none;
+    font-family: 'Arial', sans-serif;
+    border: solid 1px white;
+    border-radius: 5px;
+    padding: 5px 10px;
+    background-color: white;
+}
+
+#sobreind {
+    color: var(--texto);
+    text-decoration: none;
+    font-family: 'Arial', sans-serif;
+    border: solid 1px white;
+    border-radius: 5px;
+    padding: 5px 10px;
+    background-color: white;
+}
+
+#inicioind:hover,
+#projetosind:hover,
+#sobreind:hover {
+    background-color: #eee;
+    color: #333;
+    scale: 1.05;
+    transition: ease-in-out 0.2s;
+}
+
+.div2 {
+    grid-column: span 4 / span 4;
+    grid-row: span 4 / span 4;
+    grid-row-start: 2;
+    background-color: beige;
+}
+
+#ola {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    text-shadow: 2px 2px 2px black;
+    color: var(--texto);
+}
+
+.div2 section {
+    font-family: 'Arial', sans-serif;
+    color: black;
+    text-shadow: 2px 2px 2px white;
+    text-align: center;
+}
+
+.div3 {
+    grid-row: span 4 / span 4;
+    grid-column-start: 5;
+    grid-row-start: 2;
+    background-color: beige;
+}
+
+
+
+
+
